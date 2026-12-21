@@ -16,7 +16,6 @@ I'm studying Computer Science and Mathematics at Penn State, and I like building
 
 My work sits between data, applied AI, and full-stack products: pipelines that turn messy inputs into decisions, analytics people can actually read, and apps that real people sign in to. Outside of code I work in HR at Target, where my job is turning store and staffing data into decisions for people who don't live in spreadsheets, and I help students through Calculus as a Mathematics Learning Assistant.
 
-Looking for **Summer 2027 software, data, and AI internships**.
 
 ---
 
